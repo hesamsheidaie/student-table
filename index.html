@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <h1 class="head-h1">College Of Physics</h1>
+    <div class="all-inputs">
+
+        <div class="inputs1">
+            name : <br/><input type="text" placeholder="Enter your name" id="input1" class="input">
+        </div>
+        <div class="inputs2">
+            Age : <br/><input type="number" placeholder="Enter your Age" id="input2" class="input">
+        </div>
+        <div class="inputs3">
+           Field : <br/> <select name="" id="input3" class="select-field" >
+                <option value="none">none</option>
+                <option value="Gravity">Gravity</option>
+                <option value="Cosmology">Cosmology</option>
+            </select>
+            
+        </div>
+         <button type="submit" class="btn1" onclick="inputvalue()">Submit</button>
+         <div class="age-filter">
+             Age Filter : <br/> <button type="button" value="Ascending" onclick="afunction()" id="Ascending">Ascending</button>
+              <button type="button" onclick="bfunction()" value="Descending" id="Descending">Descending</button>
+         </div>
+         <div class="field-filter">
+            Field Filter : <br/> <button type="button" onclick="cfunction()" id="field-filter" value="field-filter">Gravity</button>
+            <button type="submit" onclick="dfunction()" id="field-filter2" value="field-filter2">Cosmology</button>
+         </div>
+         <div class="f-a-btn">
+
+             <button onclick="showFavorites()" class="fav-btn">Favorites</button>
+             <button onclick="showAll()" class="all-btn"> All</button>
+         </div>
+    </div>
+    
+    <div class="container">
+        <table class="table">
+            <Thead>
+                <tr class="trhead">
+                    <th class="table-head1">Name</th>+
+                    <th class="table-head2">Age</th>
+                    <th class="table-head3">Field</th>
+                </tr>
+             </Thead>
+            <Tbody class="table-body" id="table-body">
+    
+            </Tbody>
+
+
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+

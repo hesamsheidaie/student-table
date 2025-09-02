@@ -1,0 +1,175 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url(image/Glitchcore_fungi_Galaxy-4k-1242023.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 790px;
+  position: relative;
+  width: 87%;
+}
+.head-h1 {
+  position: relative;
+  color: red;
+  left: 185px;
+  top: -10px;
+  font-size: 54px;
+  font-style: oblique;
+}
+.container {
+  position: absolute;
+  width: 680px;
+  height: 58%;
+  top: 156px;
+  left: 37px;
+}
+.all-inputs {
+  width: 52%;
+  display: flex;
+  justify-content: space-evenly;
+  margin-left: 32px;
+}
+.inputs1 {
+  color: red;
+  font-size: 21px;
+}
+.inputs2 {
+  color: red;
+  font-size: 21px;
+}
+.inputs3 {
+  color: red;
+  font-size: 21px;
+}
+.inputs4 {
+  color: red;
+  font-size: 21px;
+}
+.age-filter {
+  color: red;
+  font-size: 17px;
+  width: 14%;
+  position: relative;
+  top: -8px;
+  left: 4px;
+}
+.field-filter {
+  color: red;
+  font-size: 17px;
+  width: 14%;
+  position: relative;
+  top: -8px;
+  left: 6px;
+}
+.select-field {
+  width: 88px;
+  height: 24px;
+}
+.btn1 {
+  width: 79px;
+  height: 27px;
+  background-color: #ffda08;
+  margin-top: 28px;
+}
+.table {
+  width: 100%;
+  height: 500px;
+  border: 2px solid #ed0041;
+  display: flex;
+  flex-direction: column;
+}
+.table-head1 {
+  padding-bottom: 16px;
+  position: relative;
+  left: -32px;
+}
+.table-head2 {
+  padding-bottom: 16px;
+  position: relative;
+  left: -99px;
+}
+.table-head3 {
+  padding-bottom: 16px;
+  position: relative;
+  left: -161px;
+}
+.table-body {
+  overflow-y: scroll;
+  display: flex;
+  height: 100%;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-content: space-between;
+  justify-content: space-evenly;
+}
+.trclass {
+  display: flex;
+  width: 100%;
+  justify-content: space-around;
+  align-items: center;
+  height: 34px;
+}
+
+.trhead {
+  display: flex;
+  justify-content: space-around;
+  color: #ffda08;
+  margin-right: 60px;
+}
+.tdrow-name {
+  color: yellow;
+  text-align: center;
+}
+.tdrow-age {
+  color: yellow;
+  text-align: center;
+}
+.tdrow-field {
+  color: yellow;
+  text-align: center;
+}
+.btn-del {
+  background-color: #38417f;
+  width: 110%;
+  height: 55%;
+  border-radius: 5px;
+}
+.trclass {
+}
+.input {
+  width: 95px;
+  font-size: 12px;
+  height: 21px;
+}
+.tdrow-name {
+  width: 8%;
+}
+.tdrow-age {
+  width: 8%;
+}
+.tdrow-field {
+  width: 8%;
+}
+.fav-svg {
+  background-image: url(image/favorite-svgrepo.svg);
+  background-size: cover;
+  width: 20px;
+  height: 20px;
+}
+.tdrow-fav i {
+  cursor: pointer;
+  color: #ffffff;
+}
+
+.tdrow-fav i.favorite {
+  color: red;
+}
+.f-a-btn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.fav-btn {
+}
+.all-btn {
+}
